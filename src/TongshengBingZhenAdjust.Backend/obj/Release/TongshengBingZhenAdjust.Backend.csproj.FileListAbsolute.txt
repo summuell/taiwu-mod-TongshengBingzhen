@@ -1,0 +1,13 @@
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\铜生丙阵调整\mod\Plugins\TongshengBingZhenAdjust.Backend.deps.json
+C:\Users\ASUS\Desktop\铜生丙阵调整\mod\Plugins\TongshengBingZhenAdjust.Backend.dll
+C:\Users\ASUS\Desktop\铜生丙阵调整\mod\Plugins\TongshengBingZhenAdjust.Backend.pdb
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.dll
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\refint\TongshengBingZhenAdjust.Backend.dll
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.pdb
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\ref\TongshengBingZhenAdjust.Backend.dll
+C:\Users\ASUS\Desktop\铜生丙阵调整\src\TongshengBingZhenAdjust.Backend\obj\Release\TongshengBingZhenAdjust.Backend.sourcelink.json
